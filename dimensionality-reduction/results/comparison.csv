@@ -1,0 +1,7 @@
+method,accuracy
+All 13 features,0.972
+Selection: ANOVA top 2,0.831
+PCA (2),0.967
+LDA (2),0.989
+ICA (2),0.972
+UMAP (2),0.966
